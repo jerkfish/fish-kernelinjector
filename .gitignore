@@ -22,6 +22,9 @@
 
 __pycache__/
 
+/*.tools
+/*.original
+
 # IDA packed/traditional databases (regenerable, machine-local)
 /*.i64
 /*.idb
